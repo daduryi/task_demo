@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go get:*)",
+      "Bash(GOPROXY=https://goproxy.cn,direct go get:*)",
+      "Bash(GOPROXY=https://goproxy.cn,direct go build:*)"
+    ]
+  }
+}
